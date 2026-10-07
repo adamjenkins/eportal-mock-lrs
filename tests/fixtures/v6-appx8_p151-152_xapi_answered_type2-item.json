@@ -1,0 +1,57 @@
+{
+  "version": "1.0.0",
+  "id": "fe4bd9d9-cd48-46ef-9582-a2a0fea3ea39",
+  "actor": {
+    "objectType": "Agent",
+    "account": {
+      "homePage": "https://example.platform.jp",
+      "name": "1fcdd088-66fc-11ec-b362-ebfd340b9cee"
+    }
+  },
+  "verb": {
+    "id": "http://adlnet.gov/expapi/verbs/answered",
+    "display": {
+      "en": "answered"
+    }
+  },
+  "object": {
+    "objectType": "Activity",
+    "id": "http://cbt.mexcbt.mext.go.jp/tao.rdf#i622045e9b35ff31863602e0f0d3ced844",
+    "definition": {
+      "name": {
+        "ja-jp": "大問 1"
+      },
+      "description": {
+        "en": "A212000600022020246000020202000000.0"
+      },
+      "type": "http://adlnet.gov/expapi/activities/question"
+    }
+  },
+  "result": {
+    "duration": "PT0.54S",
+    "completion": true,
+    "extensions": {
+      "https://mexcbt.mext.go.jp/scoringType": "auto"
+    },
+    "score": {
+      "scaled": 0.1666666,
+      "max": 6,
+      "raw": 1
+    }
+  },
+  "context": {
+    "platform": "MEXCBT",
+    "language": "en",
+    "extensions": {
+      "https://mexcbt.mext.go.jp/deliveryId": "http://cbt.mexcbt.mext.go.jp/tao.rdf#i622045f5e345c32796458b2f60e7cedf2"
+    },
+    "contextActivities": {
+      "grouping": [
+        {
+          "id": "http://cbt.mexcbt.mext.go.jp/tao.rdf#i622047cf0c83a3271d53c5b870b44b723"
+        }
+      ]
+    }
+  },
+  "timestamp": "2022-03-03T04:45:08.067+00:00"
+}

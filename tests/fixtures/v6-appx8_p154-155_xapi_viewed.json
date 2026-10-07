@@ -1,0 +1,46 @@
+{
+  "version": "1.0.0",
+  "id": "472a2eec-2f36-422c-a5ad-9c543a48f55c",
+  "actor": {
+    "objectType": "Agent",
+    "account": {
+      "homePage": "https://example.platform.jp",
+      "name": "1fcdd088-66fc-11ec-b362-ebfd340b9cee"
+    }
+  },
+  "verb": {
+    "id": "http://id.tincanapi.com/verb/viewed",
+    "display": {
+      "en": "viewed"
+    }
+  },
+  "object": {
+    "objectType": "Activity",
+    "id": "http://cbt.mexcbt.mext.go.jp/tao.rdf#i622045ef6a76e3186d714ed2f8cd340f8",
+    "definition": {
+      "name": {
+        "ja-jp": "大問 2"
+      },
+      "type": "http://activitystrea.ms/schema/1.0/page"
+    }
+  },
+  "result": {
+    "duration": "PT0.48S",
+    "completion": true
+  },
+  "context": {
+    "platform": "MEXCBT",
+    "language": "en",
+    "extensions": {
+      "https://mexcbt.mext.go.jp/deliveryId": "http://cbt.mexcbt.mext.go.jp/tao.rdf#i622045f5e345c32796458b2f60e7cedf2"
+    },
+    "contextActivities": {
+      "grouping": [
+        {
+          "id": "http://cbt.mexcbt.mext.go.jp/tao.rdf#i622047cf0c83a3271d53c5b870b44b723"
+        }
+      ]
+    }
+  },
+  "timestamp": "2022-03-03T04:45:08.852+00:00"
+}

@@ -1,0 +1,51 @@
+{
+  "version": "1.0.0",
+  "id": "b1c0a4c4-0248-4bcf-9b7a-7f6fdb7124fa",
+  "actor": {
+    "objectType": "Agent",
+    "account": {
+      "homePage": "https://example.platform.jp ",
+      "name": "1fcdd088-66fc-11ec-b362-ebfd340b9cee"
+    }
+  },
+  "verb": {
+    "id": "http://adlnet.gov/expapi/verbs/completed",
+    "display": {
+      "en": "completed"
+    }
+  },
+  "object": {
+    "objectType": "Activity",
+    "id": "http://cbt.mexcbt.mext.go.jp/tao.rdf#i622045f5e345c32796458b2f60e7cedf2",
+    "definition": {
+      "name": {
+        "ja-jp": "【C】テスト用問題(検定)"
+      },
+      "type": "http://adlnet.gov/expapi/activities/assessment"
+    }
+  },
+  "result": {
+    "success": false,
+    "completion": true,
+    "score": {
+      "scaled": 0.5,
+      "max": 10,
+      "raw": 5
+    }
+  },
+  "context": {
+    "platform": "MEXCBT",
+    "language": "en",
+    "extensions": {
+      "https://mexcbt.mext.go.jp/deliveryId": "http://cbt.mexcbt.mext.go.jp/tao.rdf#i622045f5e345c32796458b2f60e7cedf2"
+    },
+    "contextActivities": {
+      "grouping": [
+        {
+          "id": "http://cbt.mexcbt.mext.go.jp/tao.rdf#i622047cf0c83a3271d53c5b870b44b723"
+        }
+      ]
+    }
+  },
+  "timestamp": "2022-03-03T04:45:10.092+00:00"
+}

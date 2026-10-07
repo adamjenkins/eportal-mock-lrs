@@ -1,0 +1,3 @@
+{"base_url":"http://127.0.0.1:8302","basic_users":{"moodle":"change-me"},
+ "oauth_clients":{"moodle":{"secret":"change-me","scope":"statements/write statements/read"}},
+ "strict_actor":true,"page_size":100}

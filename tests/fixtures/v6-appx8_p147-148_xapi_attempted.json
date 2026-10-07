@@ -1,0 +1,42 @@
+{
+  "version": "1.0.0",
+  "id": "b2d52f2c-cc4d-42d0-bd9e-78329b1ee00f",
+  "actor": {
+    "objectType": "Agent",
+    "account": {
+      "homePage": "https://example.platform.jp",
+      "name": "1fcdd088-66fc-11ec-b362-ebfd340b9cee"
+    }
+  },
+  "verb": {
+    "id": "http://adlnet.gov/expapi/verbs/attempted",
+    "display": {
+      "en": "attempted"
+    }
+  },
+  "object": {
+    "objectType": "Activity",
+    "id": "http://cbt.mexcbt.mext.go.jp/tao.rdf#i622045f5e345c32796458b2f60e7cedf2",
+    "definition": {
+      "name": {
+        "ja-jp": "【C】テスト用問題(検定)"
+      },
+      "type": "http://adlnet.gov/expapi/activities/assessment"
+    }
+  },
+  "context": {
+    "platform": "MEXCBT",
+    "language": "en",
+    "extensions": {
+      "https://mexcbt.mext.go.jp/deliveryId": "http://cbt.mexcbt.mext.go.jp/tao.rdf#i622045f5e345c32796458b2f60e7cedf2"
+    },
+    "contextActivities": {
+      "grouping": [
+        {
+          "id": "http://cbt.mexcbt.mext.go.jp/tao.rdf#i622047cf0c83a3271d53c5b870b44b723"
+        }
+      ]
+    }
+  },
+  "timestamp": "2022-03-03T04:45:03.051+00:00"
+}

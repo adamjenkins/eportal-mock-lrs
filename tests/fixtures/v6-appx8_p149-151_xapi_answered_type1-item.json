@@ -1,0 +1,60 @@
+{
+  "version": "1.0.0",
+  "id": "0d0e1dae-1110-4a7c-931d-dc0c41865f25",
+  "actor": {
+    "objectType": "Agent",
+    "account": {
+      "homePage": "https://example.platform.jp",
+      "name": "63c5d550-6700-11ec-b362-ebfd340b9cee"
+    }
+  },
+  "verb": {
+    "id": "http://adlnet.gov/expapi/verbs/answered",
+    "display": {
+      "en": "answered"
+    }
+  },
+  "object": {
+    "objectType": "Activity",
+    "id": "http://cbt.mexcbt.mext.go.jp/tao.rdf#i621f46c56690729067c4db309ff440e01",
+    "definition": {
+      "name": {
+        "ja-jp": "隣り合う 4 枚の正三角形の真ん中の 1 枚をあ(全国学力調査 平成 29 年度中学 3 年数学 B1(1) ig_h299mb-s01"
+      },
+      "description": {
+        "en": "item-2.0, RESPONSE"
+      },
+      "type": "http://adlnet.gov/expapi/activities/cmi.interaction",
+      "interactionType": "choice"
+    }
+  },
+  "result": {
+    "success": true,
+    "duration": "PT1.8S",
+    "completion": true,
+    "extensions": {
+      "https://mexcbt.mext.go.jp/scoringType": "auto"
+    },
+    "response": "choice_2",
+    "score": {
+      "scaled": 1,
+      "max": 1,
+      "raw": 1
+    }
+  },
+  "context": {
+    "platform": "MEXCBT",
+    "language": "en",
+    "extensions": {
+      "https://mexcbt.mext.go.jp/deliveryId": "http://cbt.mexcbt.mext.go.jp/tao.rdf#i621f471fd7ad72854e7fef35d5aff7343"
+    },
+    "contextActivities": {
+      "grouping": [
+        {
+          "id": "http://cbt.mexcbt.mext.go.jp/tao.rdf#i62204defe675629744da680e3b444f565"
+        }
+      ]
+    }
+  },
+  "timestamp": "2022-03-03T05:11:15.355+00:00"
+}
