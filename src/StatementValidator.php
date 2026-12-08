@@ -31,7 +31,7 @@ use stdClass;
  * (object must be a StatementRef), SubStatement rules, context `revision`/`platform` only
  * with an Activity object.
  *
- * `strict_actor` (相互運用標準モデル Ver. 6.00 Ⅱ-2.3.1.2 and Ⅱ-4.1.4; SPEC X-2, LRS-5): an
+ * `strict_actor` (相互運用標準モデル Ver. 6.00 Ⅱ-2.3.1.2 and Ⅱ-4.1.4; V6 p.85, p.104): an
  * Agent or Group in the actor, the object, context.instructor, context.team or a
  * SubStatement must not carry `mbox`, `mbox_sha1sum`, `openid` or `name` — the only
  * identifier allowed is `account` (portal IRI + UUID). The LRS-set `authority` is exempt.

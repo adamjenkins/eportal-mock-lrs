@@ -23,7 +23,7 @@ use stdClass;
  * GET /xapi/statements query parameters: parsing, matching and output formats.
  *
  * xAPI 1.0.3 Communication §2.1.3 filters plus the 相互運用標準モデル Ver. 6.00 Ⅱ-4.1.1
- * (p.100-101, SPEC LRS-2) additions:
+ * (V6 p.100-101) additions:
  *  - `agent` matches `actor.account.name` and/or `actor.account.homePage` (either alone, or
  *    both together), unlike base xAPI which needs the whole identifier;
  *  - `categoryId` matches any `context.contextActivities.category[*].id`;
@@ -281,7 +281,7 @@ final class QueryFilter {
     }
 
     /**
-     * Compare one Agent with the filter (V6 LRS-2 partial account match).
+     * Compare one Agent with the filter (V6 p.100-101 partial account match).
      *
      * @param array<string,mixed> $agent
      * @param array<string,mixed> $filter

@@ -20,8 +20,8 @@ use MockLrs\Http\Response;
 
 /**
  * 403 for the xAPI resources the 相互運用標準モデル forbids storing in an LRS:
- * State, Agents, Activities, Agent Profile, Activity Profile (Ver. 6.00 Ⅱ-4.1.4 p.104,
- * SPEC LRS-5). Any method, any parameters.
+ * State, Agents, Activities, Agent Profile, Activity Profile (Ver. 6.00 Ⅱ-4.1.4, V6 p.104).
+ * Any method, any parameters.
  *
  * @package    eportal_mock_lrs
  * @copyright  2026 Adam Jenkins <adam@wisecat.net>
@@ -37,7 +37,7 @@ final class ForbiddenController {
         '/xapi/activities/profile',
     ];
 
-    /** Error text (dev-docs/gakushu-e-portal/RELATIONS.md §7.4). */
+    /** Error text returned with the 403. */
     public const MESSAGE = 'forbidden by 相互運用標準モデル Ver.6.00 Ⅱ-4.1.4';
 
     /**

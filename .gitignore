@@ -5,3 +5,11 @@
 /config/config.json
 /var/*
 !/var/.gitkeep
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+.DS_Store
+*.swp
+/.idea/
+/.vscode/
+/node_modules/

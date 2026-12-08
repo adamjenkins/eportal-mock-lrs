@@ -21,7 +21,7 @@ use MockLrs\Http\Request;
 
 /**
  * Authentication for /xapi/*: HTTP Basic (config `basic_users`) or an OAuth 2.0 bearer token
- * issued by `/oauth/token` (相互運用標準モデル Ver. 6.00 Ⅱ-4.1.2, SPEC LRS-3).
+ * issued by `/oauth/token` (相互運用標準モデル Ver. 6.00 Ⅱ-4.1.2, V6 p.102; RFC 6749 §4.4).
  *
  * Basic users may read and write. A bearer token may do what its scope allows:
  * read = `statements/read`, `all/read` or `all`; write = `statements/write` or `all`.

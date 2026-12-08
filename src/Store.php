@@ -24,7 +24,7 @@ use RuntimeException;
  *
  * Statements are stored as the JSON text the LRS will return (with `stored`, `authority`
  * and `version` set). Only statements and tokens are stored: no State, Agents, Activities
- * or profile documents (相互運用標準モデル Ver. 6.00 Ⅱ-4.1.4, SPEC LRS-5).
+ * or profile documents (相互運用標準モデル Ver. 6.00 Ⅱ-4.1.4, V6 p.104).
  *
  * @package    eportal_mock_lrs
  * @copyright  2026 Adam Jenkins <adam@wisecat.net>

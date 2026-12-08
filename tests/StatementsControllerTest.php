@@ -209,7 +209,7 @@ final class StatementsControllerTest extends LrsTestCase {
         }
         $ids = fn(string $q) => array_column($this->call('GET', '/xapi/statements', $q)->data()['statements'], 'id');
 
-        // V6 LRS-2: account.name alone, account.homePage alone, or both.
+        // V6 p.100-101: account.name alone, account.homePage alone, or both.
         $byname = 'agent=' . rawurlencode('{"account":{"name":"aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa"}}');
         $this->assertEqualsCanonicalizing([self::A, self::C], $ids($byname));
         $byhome = 'agent=' . rawurlencode('{"account":{"homePage":"https://example.platform.jp"}}');
