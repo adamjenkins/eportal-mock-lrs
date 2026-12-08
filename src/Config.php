@@ -19,10 +19,14 @@ namespace MockLrs;
 use RuntimeException;
 
 /**
- * Configuration (dev-docs/gakushu-e-portal/RELATIONS.md §7.4).
+ * Configuration.
  *
  * Path: the `MOCK_CONFIG` environment variable, else `config/config.json`, else (with a
  * warning on STDERR / the PHP log) `config/config.dist.json`.
+ *
+ * config.dist.json ships the published password and client secret `change-me`. While any Basic
+ * password or OAuth client secret still equals it, loading logs a warning and App refuses every
+ * client that is not on the loopback interface (HTTP 500), so local runs keep working.
  *
  * Keys: base_url, basic_users {user: password}, oauth_clients {id: {secret, scope}},
  * strict_actor (bool, default true), page_size (int, default 100), plus the optional
@@ -45,6 +49,9 @@ final class Config {
         'token_ttl' => 3600,
         'max_body_bytes' => 10485760,
     ];
+
+    /** The published placeholder password and secret of config.dist.json. */
+    public const DEFAULT_SECRET = 'change-me';
 
     /**
      * Load the configuration file.
@@ -69,7 +76,33 @@ final class Config {
         if (!is_array($data)) {
             throw new RuntimeException('Config file is not a JSON object: ' . $path);
         }
-        return self::from_array($data);
+        $config = self::from_array($data);
+        if (self::uses_default_credentials($config)) {
+            error_log('eportal-mock-lrs: WARNING: ' . $path . ' still holds the published password or client secret '
+                . '"' . self::DEFAULT_SECRET . '". Requests from other hosts than 127.0.0.1 / ::1 are refused '
+                . 'with HTTP 500 until you set your own in config/config.json.');
+        }
+        return $config;
+    }
+
+    /**
+     * Whether any Basic password or OAuth client secret is still the published `change-me`.
+     *
+     * @param array<string,mixed> $config From from_array().
+     * @return bool
+     */
+    public static function uses_default_credentials(array $config): bool {
+        foreach ($config['basic_users'] as $password) {
+            if ($password === self::DEFAULT_SECRET) {
+                return true;
+            }
+        }
+        foreach ($config['oauth_clients'] as $client) {
+            if (is_array($client) && ($client['secret'] ?? null) === self::DEFAULT_SECRET) {
+                return true;
+            }
+        }
+        return false;
     }
 
     /**

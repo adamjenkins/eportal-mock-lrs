@@ -21,7 +21,10 @@ use MockLrs\Http\Request;
 use MockLrs\Http\Response;
 
 /**
- * Router (dev-docs/gakushu-e-portal/RELATIONS.md §7.4).
+ * Router.
+ *
+ * While the configuration still holds the published `change-me` credentials, every request from a
+ * client that is not on the loopback interface gets HTTP 500 with an explanation (see Config).
  *
  * | Method   | Path                    | Handler |
  * |----------|-------------------------|---------|
@@ -69,7 +72,13 @@ final class App {
      */
     public function handle(Request $request): Response {
         try {
-            $response = $this->route($request);
+            if (!$request->is_loopback() && Config::uses_default_credentials($this->config)) {
+                $response = Response::json(500, ['error' => 'refusing to serve: the configuration still holds the '
+                    . 'published credentials "' . Config::DEFAULT_SECRET . '". Set your own passwords and client '
+                    . 'secrets in config/config.json, or call the stub from 127.0.0.1 only.']);
+            } else {
+                $response = $this->route($request);
+            }
         } catch (HttpError $e) {
             $response = $e->response();
         } catch (\Throwable $e) {
